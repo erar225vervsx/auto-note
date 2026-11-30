@@ -1865,8 +1865,10 @@
       "20261128-1154-b48e43-ig-6.png",
       "20261128-1154-b48e43-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 25
+    "status": "published",
+    "issue": 25,
+    "url": "https://note.com/ai_kakunin/n/nfd0c8a2afb52",
+    "published_at": "2026-11-30T16:18:37.064548+09:00"
   },
   {
     "title": "生成AIで社内アンケートを作る 答えやすく偏らない5手順",
