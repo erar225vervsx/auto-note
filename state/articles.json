@@ -1551,8 +1551,10 @@
       "20261127-1154-c3e98d-ig-6.png",
       "20261127-1154-c3e98d-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 21
+    "status": "published",
+    "issue": 21,
+    "url": "https://note.com/ai_kakunin/n/n127865d17cbd",
+    "published_at": "2026-11-30T16:17:02.313485+09:00"
   },
   {
     "title": "生成AIで人事評価の自己評価を書く 盛らず埋もれない5手順",
