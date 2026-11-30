@@ -2093,8 +2093,10 @@
       "20261129-1752-ab68b5-ig-6.png",
       "20261129-1752-ab68b5-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 28
+    "status": "published",
+    "issue": 28,
+    "url": "https://note.com/ai_kakunin/n/ne5f1e16912eb",
+    "published_at": "2026-11-30T16:21:05.349888+09:00"
   },
   {
     "title": "生成AIで稟議書を下書きする 差し戻されにくい5手順",
