@@ -2171,7 +2171,9 @@
       "20261130-1152-a3268b-ig-6.png",
       "20261130-1152-a3268b-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 29
+    "status": "published",
+    "issue": 29,
+    "url": "https://note.com/ai_kakunin/n/ne8b58eb239ab",
+    "published_at": "2026-11-30T16:21:59.970780+09:00"
   }
 ]
