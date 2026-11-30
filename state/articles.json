@@ -2016,8 +2016,10 @@
       "20261129-1158-19ba0f-ig-6.png",
       "20261129-1158-19ba0f-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 27
+    "status": "published",
+    "issue": 27,
+    "url": "https://note.com/ai_kakunin/n/nb9ff02ca7446",
+    "published_at": "2026-11-30T16:20:18.795899+09:00"
   },
   {
     "title": "生成AIで仕事をタスクに分解する 予定倒れを防ぐ5手順",
