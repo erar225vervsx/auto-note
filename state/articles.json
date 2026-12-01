@@ -2253,5 +2253,80 @@
     ],
     "status": "awaiting_publish",
     "issue": 30
+  },
+  {
+    "title": "生成AIが示した出典は本物? 存在しない文献を見抜く5手順",
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "ハルシネーション",
+      "ファクトチェック",
+      "仕事術",
+      "業務効率化",
+      "資料作成"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "生成AI 出典 確認 存在しない",
+    "review": {
+      "score": 82,
+      "reader": {
+        "score_before": 80,
+        "score_after": 88,
+        "fixed": [
+          "記事自身の参照資料を末尾に追加",
+          "研究のモデルと年を明記",
+          "手順3に迷うケースの扱いと差し替え後の確認を追加",
+          "本文が読めない資料の確かめ方を追加",
+          "検索機能付きAIの見分け方とDOIでの確認を追加"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "GIGAZINE: AIが生成した引用の捏造・誤りに関する研究の紹介(2025年12月7日)",
+        "url": "https://gigazine.net/news/20251207-ai-generated-citations-fabrication-errors"
+      },
+      {
+        "title": "JMIR Mental Health: Influence of Topic Familiarity and Prompt Specificity on Citation Fabrication in Mental Health Research Using Large Language Models",
+        "url": "https://mental.jmir.org/2025/1/e80371"
+      },
+      {
+        "title": "マネーフォワード クラウド: AIのハルシネーションと確認方法",
+        "url": "https://biz.moneyforward.com/ai/basic/7793/"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "生成AIに「根拠の資料も教えて」と頼んで、出てきたURLを資料に貼ったら開けなかった。そんな失敗を防ぐための確認手順をnoteにまとめました。\n\nAIが出した引用を学術データベースで調べたら、5件に1件ほどが実在しなかったという研究もあります。本物の文献でも、年や内容の紹介がずれていることがあります。\n\n「実在するか」と「書かれた内容が合っているか」を分けて確かめる5手順です。",
+        "AIが示した出典を確かめるときのコツ。\n\nURLが開けただけで安心しないこと。実在するサイトのトップページや、まったく別の記事が開くことがあります。\n\nページの題名と中身が、AIの紹介した資料と同じかまで見て、初めて「確かめた」と言えます。開けなかったURLは手で直さず、資料名で検索し直すのが安全です。"
+      ],
+      "ig_points": [
+        "出典は一覧にさせ、不明は不明と書かせる",
+        "URLは開いて題名と中身まで見る",
+        "開けない出典は資料名で検索し直す",
+        "数字が本当に資料にあるか確かめる",
+        "確認した日と結果を出典の横に残す"
+      ],
+      "ig_caption": "生成AIが示した論文名やURL、そのまま資料に貼っていませんか。\n\nAIは、実在しない文献やURLを本物そっくりの形で出すことがあります。本物の資料でも、年や内容の紹介がずれていることもあります。\n\n仕事で使う前に、「実在するか」と「内容が合っているか」を分けて確かめる5つの手順をまとめました。ブラウザと検索だけでできる方法です。\n\n詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #ハルシネーション #ファクトチェック #仕事術 #業務効率化 #資料作成 #AI活用 #会社員 #スキルアップ",
+      "ig_cta": "出典は「AIの外」で確かめよう"
+    },
+    "writer": "claude",
+    "slug": "20261201-1156-bdac7d",
+    "created_at": "2026-12-01T11:56:45.223585+09:00",
+    "eyecatch": "20261201-1156-bdac7d-eyecatch.png",
+    "data_backed": true,
+    "topic": "生成AIが示した文献・URLが実在するか、内容が合っているかを仕事で使う前に確かめる5手順",
+    "ig_images": [
+      "20261201-1156-bdac7d-ig-1.png",
+      "20261201-1156-bdac7d-ig-2.png",
+      "20261201-1156-bdac7d-ig-3.png",
+      "20261201-1156-bdac7d-ig-4.png",
+      "20261201-1156-bdac7d-ig-5.png",
+      "20261201-1156-bdac7d-ig-6.png",
+      "20261201-1156-bdac7d-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 31
   }
 ]
