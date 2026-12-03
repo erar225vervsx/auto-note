@@ -2553,5 +2553,89 @@
     ],
     "status": "awaiting_publish",
     "issue": 34
+  },
+  {
+    "title": "生成AIとの長いやりとりがずれてきたら 引き継ぎ5手順",
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "Claude",
+      "AI活用",
+      "プロンプト",
+      "仕事術",
+      "業務効率化"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "ChatGPT 長い会話 引き継ぎ",
+    "review": {
+      "score": 80,
+      "reader": {
+        "score_before": 82,
+        "score_after": 92,
+        "fixed": [
+          "研究結果の当てはめ方を「途中で追加・変更した指示」に直し、実験の範囲を明記",
+          "上限表示で依頼文を送れないときの代替手順を追加",
+          "「5分で大きく減る」の断定を弱めた",
+          "Claudeの自動要約の条件(コード実行が有効な場合)と履歴保存を明記",
+          "「メモリ」の誤解を防ぐため表示文言と注意を追加",
+          "引き継ぎメモの記入例と長い原稿の貼り方の注意を追加"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "Why does ChatGPT say \"Context window full\" or \"Chat memory full\"?(OpenAI Help Center)",
+        "url": "https://help.openai.com/en/articles/20001639-why-does-chatgpt-say-context-window-full-or-chat-memory-full"
+      },
+      {
+        "title": "How do usage and length limits work?(Claude Help Center)",
+        "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"
+      },
+      {
+        "title": "Lost in the Middle: How Language Models Use Long Contexts(arXiv)",
+        "url": "https://arxiv.org/abs/2307.03172"
+      },
+      {
+        "title": "ChatGPTの長さの上限の原因と対策(マネーフォワード クラウド)",
+        "url": "https://biz.moneyforward.com/ai/basic/3128/"
+      },
+      {
+        "title": "Should you start a new chat with ChatGPT every time you use it?(TechRadar)",
+        "url": "https://www.techradar.com/computing/artificial-intelligence/should-you-start-a-new-chat-with-chatgpt-every-time-you-use-it-heres-your-guide-for-when-to-keep-the-conversation-going"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "生成AIと長くやりとりしていると、最初に頼んだ「です・ます調」「300字以内」が、いつの間にか守られなくなることがあります。\n\n言い直しを繰り返す前に、いったん新しいチャットへ引き継ぐのも手です。\n\n引き継ぎメモを作らせる依頼文と、引き継いだ後に確かめる点を5つの手順にまとめました。",
+        "生成AIとの作業を新しいチャットに引き継ぐとき、メモに「やめたこと」の欄を作っておくと便利です。\n\n不採用にした案を書いておかないと、新しいチャットのAIがその案をまた良い案として出してくることがあります。\n\n目的・守る条件・決まったこと・やめたこと・未決事項・次の作業。この6項目で、引き継ぎがぐっと楽になります。"
+      ],
+      "ig_points": [
+        "最初の条件が守られなくなったら引き継ぎどき",
+        "項目を決めて引き継ぎメモを作らせる",
+        "メモは自分で読み、抜けと書き足しを直す",
+        "最新の原稿はAIを通さず自分でコピー",
+        "新チャットではまず条件を言い直させる"
+      ],
+      "ig_caption": "生成AIと一つのチャットで長く作業していると、最初に伝えた条件が守られなくなったり、捨てたはずの案が戻ってきたりすることがあります。\n\nそんなときは、言い直しを繰り返すより、新しいチャットに引き継いで仕切り直す方法があります。\n\n今のチャットで「引き継ぎメモ」を作らせ、自分で直し、最新の原稿と一緒に新しいチャットへ渡す。最初に条件を言い直させてから作業を再開する。この流れを5つの手順にまとめました。\n\n詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #Claude #AI活用 #業務効率化 #仕事術 #プロンプト #会社員の学び #デスクワーク",
+      "ig_cta": "長いチャットは引き継いで仕切り直そう"
+    },
+    "writer": "claude",
+    "slug": "20261203-1152-5a15e9",
+    "created_at": "2026-12-03T11:52:31.197599+09:00",
+    "eyecatch": "20261203-1152-5a15e9-eyecatch.png",
+    "data_backed": true,
+    "topic": "長くなった生成AIのチャットで指示が守られなくなったときに、引き継ぎメモを作って新しいチャットで再開する手順",
+    "ig_images": [
+      "20261203-1152-5a15e9-ig-1.png",
+      "20261203-1152-5a15e9-ig-2.png",
+      "20261203-1152-5a15e9-ig-3.png",
+      "20261203-1152-5a15e9-ig-4.png",
+      "20261203-1152-5a15e9-ig-5.png",
+      "20261203-1152-5a15e9-ig-6.png",
+      "20261203-1152-5a15e9-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 35
   }
 ]
