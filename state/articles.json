@@ -2559,8 +2559,10 @@
       "20261202-1753-35c994-ig-6.png",
       "20261202-1753-35c994-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 34
+    "status": "published",
+    "issue": 34,
+    "url": "https://note.com/ai_kakunin/n/n5a1bb345026f",
+    "published_at": "2026-12-04T14:07:09.616522+09:00"
   },
   {
     "title": "生成AIとの長いやりとりがずれてきたら 引き継ぎ5手順",
