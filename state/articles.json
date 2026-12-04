@@ -2486,8 +2486,10 @@
       "20261202-1153-45a5d0-ig-6.png",
       "20261202-1153-45a5d0-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 33
+    "status": "published",
+    "issue": 33,
+    "url": "https://note.com/ai_kakunin/n/n6e2d12387134",
+    "published_at": "2026-12-04T14:06:23.180936+09:00"
   },
   {
     "title": "生成AIで1年の仕事を振り返る 記憶頼みにしない5手順",
