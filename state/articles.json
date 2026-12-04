@@ -2251,8 +2251,10 @@
       "20261130-1753-7d6ad2-ig-6.png",
       "20261130-1753-7d6ad2-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 30
+    "status": "published",
+    "issue": 30,
+    "url": "https://note.com/ai_kakunin/n/nb5ac23e12503",
+    "published_at": "2026-12-04T14:03:56.635381+09:00"
   },
   {
     "title": "生成AIが示した出典は本物? 存在しない文献を見抜く5手順",
