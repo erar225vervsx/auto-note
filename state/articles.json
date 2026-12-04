@@ -2869,7 +2869,9 @@
       "20261204-1752-52536a-ig-6.png",
       "20261204-1752-52536a-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 38
+    "status": "published",
+    "issue": 38,
+    "url": "https://note.com/ai_kakunin/n/n8d3465ccc3d7",
+    "published_at": "2026-12-04T19:25:26.850210+09:00"
   }
 ]
