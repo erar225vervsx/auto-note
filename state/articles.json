@@ -3254,8 +3254,10 @@
       "20261207-1152-a93901-ig-6.png",
       "20261207-1152-a93901-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 43
+    "status": "published",
+    "issue": 43,
+    "url": "https://note.com/ai_kakunin/n/n9334b0c6a157",
+    "published_at": "2026-12-07T19:25:12.979359+09:00"
   },
   {
     "title": "生成AIに先に質問させる 指示の抜けを埋める5手順",
