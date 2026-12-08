@@ -3402,8 +3402,10 @@
       "20261208-1152-e39bd1-ig-6.png",
       "20261208-1152-e39bd1-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 45
+    "status": "published",
+    "issue": 45,
+    "url": "https://note.com/ai_kakunin/n/n86ea1ae1dbbf",
+    "published_at": "2026-12-08T19:25:09.462788+09:00"
   },
   {
     "title": "取引先への年賀状を生成AIで作る 失礼を防ぐ5手順",
