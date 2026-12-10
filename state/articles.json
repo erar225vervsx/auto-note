@@ -3711,8 +3711,10 @@
       "20261210-1151-b0cab9-ig-6.png",
       "20261210-1151-b0cab9-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 49
+    "status": "published",
+    "issue": 49,
+    "url": "https://note.com/ai_kakunin/n/na0991fc365c8",
+    "published_at": "2026-12-10T19:25:24.319604+09:00"
   },
   {
     "title": "生成AIで断りのメールを書く 誤解させない5手順",
