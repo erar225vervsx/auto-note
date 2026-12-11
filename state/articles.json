@@ -3862,8 +3862,10 @@
       "20261211-1153-6eb09c-ig-6.png",
       "20261211-1153-6eb09c-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 51
+    "status": "published",
+    "issue": 51,
+    "url": "https://note.com/ai_kakunin/n/n6dfcd1c9d543",
+    "published_at": "2026-12-11T19:25:35.868946+09:00"
   },
   {
     "title": "改訂前後の文書を生成AIで比べる 変更の見落としを防ぐ5手順",
