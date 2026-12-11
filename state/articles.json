@@ -3947,7 +3947,9 @@
       "20261211-1753-b192a8-ig-6.png",
       "20261211-1753-b192a8-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 52
+    "status": "published",
+    "issue": 52,
+    "url": "https://note.com/ai_kakunin/n/n2fa94a58a904",
+    "published_at": "2026-12-11T19:27:18.088914+09:00"
   }
 ]
