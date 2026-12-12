@@ -4022,5 +4022,88 @@
     ],
     "status": "awaiting_publish",
     "issue": 53
+  },
+  {
+    "title": "生成AIで商品紹介文を書く 言い過ぎを防ぐ5手順",
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "AI活用",
+      "商品説明",
+      "ネットショップ",
+      "小規模事業者",
+      "景品表示法"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "生成AI 商品説明文 書き方 注意点",
+    "review": {
+      "score": 83,
+      "reader": {
+        "score_before": 82,
+        "score_after": 91,
+        "fixed": [
+          "禁止語が混ざるという文の誤記を修正",
+          "薬機法の対象を出典どおりに直し、健康食品の注意を追加",
+          "二重価格の目安3つを本文に明記",
+          "例の事実カードに具体値を入れ、空欄ひな形と記録ひな形を追加",
+          "作った口コミは載せないと明確化し、相談先の探し方を追記"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "優良誤認とは(消費者庁)",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/misleading_representation"
+      },
+      {
+        "title": "不実証広告規制(消費者庁)",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/representation_regulation/misleading_representation/not_demonstrated_ad"
+      },
+      {
+        "title": "表示対策 よくある質問 景品表示法関係(消費者庁)",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/faq/representation/"
+      },
+      {
+        "title": "ステルスマーケティングに関する景品表示法の規制(消費者庁)",
+        "url": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing"
+      },
+      {
+        "title": "医薬品等の広告規制について(厚生労働省)",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/koukokukisei/index.html"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "生成AIに商品の紹介文を頼んだら、「業界最高水準」「誰でも簡単」など、こちらが伝えていない言葉が入っていたことはありませんか。\n\nAIが書いた文でも、公開すれば売り手の表示です。\n\n使ってよい事実を先に「事実カード」にまとめる、出てきた文を主張ごとに分けて根拠を確かめる。言い過ぎを公開前に止める5つの手順を、例文とひな形つきでnoteにまとめました。",
+        "生成AIの紹介文を公開する前に、次の言葉を探してみてください。\n\n・比べる言葉:最高、No.1、唯一\n・言い切る言葉:必ず、誰でも、永久\n・効果の言葉:〜に効く、清潔を保つ、長持ち\n・お得さの言葉:今だけ、最安、〇円引き\n\n見つけたら、手元の資料で示せるかを確かめます。示せなければ、サイズや素材など確かめられる事実に置き換えるか、消します。\n\n地味になっても、確かめられることだけが書いてある紹介文のほうが安心して出せます。"
+      ],
+      "ig_points": [
+        "AIに頼む前に使ってよい事実をカードにまとめる",
+        "依頼文で「カードにないことは書かない」と伝える",
+        "足りない情報は「要確認」として別に出させる",
+        "出てきた文を主張に分けて根拠の有無を確かめる",
+        "根拠のない言葉は事実に置き換えるか、消す"
+      ],
+      "ig_caption": "生成AIで商品やサービスの紹介文を作ると、こちらが伝えていない「最高」「誰でも」「長持ち」といった言葉が混ざることがあります。AIが書いた文でも、公開すれば売り手の表示です。\n\n言い過ぎを公開前に止めるには、AIに頼む前に使ってよい事実をまとめておくこと、出てきた文を主張ごとに分けて根拠を確かめることが大切です。\n\nnoteでは、事実カードのひな形、依頼文の例、言い換えの例、公開前の記録の残し方まで紹介しています。\n\n詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #AI活用 #商品説明 #ネットショップ #小規模事業者 #業務効率化 #景品表示法 #仕事術 #文章作成",
+      "ig_cta": "公開前に、根拠を一つずつ確かめよう"
+    },
+    "writer": "claude",
+    "slug": "20261212-1753-b72669",
+    "created_at": "2026-12-12T17:53:40.363516+09:00",
+    "eyecatch": "20261212-1753-b72669-eyecatch.png",
+    "data_backed": true,
+    "topic": "生成AIで商品・サービスの紹介文を作るとき、根拠のない誇張表現を公開前に止める手順(事実カード、依頼文、主張の分解、言い換え、記録)",
+    "ig_images": [
+      "20261212-1753-b72669-ig-1.png",
+      "20261212-1753-b72669-ig-2.png",
+      "20261212-1753-b72669-ig-3.png",
+      "20261212-1753-b72669-ig-4.png",
+      "20261212-1753-b72669-ig-5.png",
+      "20261212-1753-b72669-ig-6.png",
+      "20261212-1753-b72669-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 54
   }
 ]
