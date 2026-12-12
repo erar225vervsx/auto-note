@@ -4020,8 +4020,10 @@
       "20261212-1152-7c5b53-ig-6.png",
       "20261212-1152-7c5b53-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 53
+    "status": "published",
+    "issue": 53,
+    "url": "https://note.com/ai_kakunin/n/n76d6cbca0f69",
+    "published_at": "2026-12-12T19:25:16.274358+09:00"
   },
   {
     "title": "生成AIで商品紹介文を書く 言い過ぎを防ぐ5手順",
