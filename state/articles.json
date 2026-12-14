@@ -4317,8 +4317,10 @@
       "20261214-1152-d98765-ig-6.png",
       "20261214-1152-d98765-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 57
+    "status": "published",
+    "issue": 57,
+    "url": "https://note.com/ai_kakunin/n/naeff69aff691",
+    "published_at": "2026-12-14T19:25:26.986956+09:00"
   },
   {
     "title": "生成AIで日程調整メールを作る 往復を減らす5手順",
