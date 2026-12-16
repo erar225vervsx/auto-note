@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261216-1152-671c46",
+  "title": "生成AIで仕事の依頼文を作る 頼み直しを減らす5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2026-12-16T11:52:06.192004+09:00"
+ },
+ {
   "slug": "20261215-1752-3f6e57",
   "title": "長いメールの経緯を生成AIで整理 最新の結論を取り違えない5手順",
   "status": "published",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-11-17T15:53:00.568303+09:00"
- },
- {
-  "slug": "20261116-1914-92b40d",
-  "title": "生成AIの回答を仕事で使う前に。誤りを防ぐ確認5ステップ",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-11-16T19:14:20.267317+09:00"
  }
 ]
