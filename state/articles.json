@@ -4700,5 +4700,93 @@
     "issue": 62,
     "url": "https://note.com/ai_kakunin/n/n0734c93245a8",
     "published_at": "2026-12-16T19:26:48.631791+09:00"
+  },
+  {
+    "title": "前任者のExcel数式を生成AIに読ませる 壊さず引き継ぐ5手順",
+    "tags": [
+      "生成AI",
+      "Excel",
+      "業務効率化",
+      "引き継ぎ",
+      "ChatGPT",
+      "仕事術",
+      "事務"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "Excel 数式 引き継ぎ 生成AI 解読",
+    "review": {
+      "score": 82,
+      "reader": {
+        "score_before": 78,
+        "score_after": 90,
+        "fixed": [
+          "調査の対象・設問・内訳を出典どおりに修正",
+          "機能名を[数式の検証]に修正",
+          "端の値の試し方に行のコピー・集計範囲外・後片付けを追加",
+          "マクロ入りファイルでコンテンツの有効化を押さない注意を追加",
+          "説明シートはコピーで確かめてから元ファイルへ入れる段取りに",
+          "FORMULATEXTとトレースの限界を追記"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "マニュアルのないファイルを「だましだまし」運用 6割超が「前任者の謎マクロ・関数」に苦労(@IT)",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2609/29/news045.html"
+      },
+      {
+        "title": "FORMULATEXT function(Microsoft サポート)",
+        "url": "https://support.microsoft.com/en-us/office/formulatext-function-0a786771-54fd-4ae2-96ee-09cda35439c8"
+      },
+      {
+        "title": "Show and print formulas(Microsoft サポート)",
+        "url": "https://support.microsoft.com/en-us/excel/show-and-print-formulas"
+      },
+      {
+        "title": "Excel で数式エラーを検出する(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/detect-formula-errors-in-excel"
+      },
+      {
+        "title": "Excel でマクロを実行する(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-jp/excel/run-a-macro-in-excel"
+      },
+      {
+        "title": "計算式の間違っているところを見つけたい(キヤノン)",
+        "url": "https://canon.jp/biz/solution/smb/tips/excel/doc/07"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "引き継いだExcelに、意味の分からない長い数式。触るのが怖くて放置していませんか。\n\n生成AIは数式を日本語に直す相手として便利ですが、説明をうのみにして書き換えると、別の集計が静かに狂うことがあります。\n\n元ファイルを守る→伏せて貼る→「数式だけでは判断できない点」まで説明させる→参照元のトレースと手計算で確かめる→説明シートに残す。\n\nこの5手順と、そのまま使える依頼文をnoteにまとめました。",
+        "Excelの数式を生成AIに説明させるときは、依頼文に「数式だけでは判断できない点を挙げて。推測で補った部分は推測と書いて」と入れるのがおすすめです。\n\n数式の中の「0.9」が会員割引なのか、昔の特別対応の名残なのかは、数式からは分かりません。聞かないと、AIはもっともらしい理由で埋めてしまうことがあります。\n\n分からない点が見えれば、誰に何を聞けばいいかも決まります。"
+      ],
+      "ig_points": [
+        "作業は必ずファイルのコピーで",
+        "困っている列の数式を1〜2行だけ書き出す",
+        "シート名や人名を伏せ、表の目的を添える",
+        "「判断できない点」までAIに説明させる",
+        "トレースと手計算1行で説明を確かめる"
+      ],
+      "ig_caption": "引き継いだExcelの数式が読めない。そんなとき、生成AIに説明させると理解が早くなります。\n\nただ、AIは表の目的も中身の値も知りません。説明をそのまま信じて書き換えると、別の集計がずれることも。\n\n大事なのは、AIに読ませる→実物で確かめる→分かったことを表に残す、の順番です。マクロ入りのファイルは、調べ終わるまで「コンテンツの有効化」を押さないのも忘れずに。\n\n手順と依頼文はnoteにまとめています。\n詳しくはプロフィールのリンクから\n\n#生成AI #Excel #エクセル #業務効率化 #引き継ぎ #ChatGPT #仕事術 #事務職 #AI活用 #働き方",
+      "ig_cta": "AIに読ませて、自分で確かめよう"
+    },
+    "writer": "claude",
+    "slug": "20261217-1152-eda69e",
+    "created_at": "2026-12-17T11:52:58.563473+09:00",
+    "eyecatch": "20261217-1152-eda69e-eyecatch.png",
+    "data_backed": true,
+    "topic": "引き継いだExcelの分からない数式・マクロを生成AIに説明させ、参照元のトレースや手計算で確かめ、説明シートに残して引き継ぐ手順",
+    "ig_images": [
+      "20261217-1152-eda69e-ig-1.png",
+      "20261217-1152-eda69e-ig-2.png",
+      "20261217-1152-eda69e-ig-3.png",
+      "20261217-1152-eda69e-ig-4.png",
+      "20261217-1152-eda69e-ig-5.png",
+      "20261217-1152-eda69e-ig-6.png",
+      "20261217-1152-eda69e-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 63
   }
 ]
