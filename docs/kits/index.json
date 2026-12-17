@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261217-1753-9cf35d",
+  "title": "Excelのエラー表示を生成AIで直す 隠さず原因を探る5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2026-12-17T17:53:42.797163+09:00"
+ },
+ {
   "slug": "20261217-1152-eda69e",
   "title": "前任者のExcel数式を生成AIに読ませる 壊さず引き継ぐ5手順",
   "status": "awaiting_publish",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-11-19T11:51:17.688974+09:00"
- },
- {
-  "slug": "20261118-1751-998e11",
-  "title": "生成AIに任せる仕事・任せない仕事 迷わない3つの質問",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-11-18T17:51:13.615401+09:00"
  }
 ]

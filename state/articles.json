@@ -4788,5 +4788,100 @@
     ],
     "status": "awaiting_publish",
     "issue": 63
+  },
+  {
+    "title": "Excelのエラー表示を生成AIで直す 隠さず原因を探る5手順",
+    "tags": [
+      "生成AI",
+      "Excel",
+      "業務効率化",
+      "ChatGPT",
+      "仕事術",
+      "事務",
+      "エクセル"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "Excel エラー 生成AI 直し方",
+    "review": {
+      "score": 80,
+      "reader": {
+        "score_before": 78,
+        "score_after": 90,
+        "fixed": [
+          "#NAME?のバージョン違いを届いた場合・送った場合で書き分けた",
+          "IFERRORの注意の出典を#VALUE!のページに特定",
+          "生成AIの断定に「数式だけを貼った場合」の条件を付けた",
+          "エラー件数の数え方を追加",
+          "IFERRORで文字を出す副作用とIFNAを追記"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "Excel で数式エラーを検出する(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/detect-formula-errors-in-excel"
+      },
+      {
+        "title": "エラー値 #N/A を修正する方法(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/how-to-correct-a-n-a-error"
+      },
+      {
+        "title": "エラー値 #VALUE! を修正する(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/how-to-correct-a-value-error"
+      },
+      {
+        "title": "エラー値 #REF! を修正する方法(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/how-to-correct-a-ref-error"
+      },
+      {
+        "title": "#SPILL! を修正する方法(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/Excel/how-to-correct-a-spill-error"
+      },
+      {
+        "title": "How to correct a #DIV/0! error(Microsoft Support)",
+        "url": "https://support.microsoft.com/en-us/excel/how-to-correct-a-div-0-error"
+      },
+      {
+        "title": "How to correct a #NAME? error(Microsoft Support)",
+        "url": "https://support.microsoft.com/en-us/excel/how-to-correct-a-name-error"
+      },
+      {
+        "title": "Excelファイルが相手先で「#NAME?」エラー発生? 互換性チェックの基本(@IT)",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2512/22/news015.html"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "Excelの #N/A を生成AIに「消して」と頼むと、IFERRORで包んだ数式が返ってくることがあります。\n\nエラーは消えても、0や空欄に置き換わっただけなら、合計がひっそり少なくなっているかもしれません。\n\nエラーの種類を見分ける→数式・参照先の値・Excelの種類をそろえる→「隠さず原因を、確かめ方つきで」と頼む→自分のExcelで確かめる→直したら検算する。\n\nこの5手順と、そのまま使える依頼文をnoteにまとめました。",
+        "VLOOKUPが #N/A になるのに、見た目は同じ値。そんなときは空いたセルで2つだけ試してみてください。\n\n=ISTEXT(A2) がTRUEなら、数字に見えて文字列です。\n=LEN(A2) が思ったより大きければ、見えないスペースが紛れています。\n\n確かめた結果を「LENは6でした」と生成AIに伝えると、原因の候補をぐっと絞ってもらえます。"
+      ],
+      "ig_points": [
+        "「エラーを消して」ではなく「原因を」と頼む",
+        "エラーの種類で探す場所を絞る",
+        "数式・参照先の値・Excelの種類を添える",
+        "ISTEXTとLENで値の形を確かめる",
+        "直したら件数・0・手計算で検算する"
+      ],
+      "ig_caption": "Excelのエラー表示、生成AIに「消して」と頼んでいませんか。\n\nIFERRORで包むと見た目はきれいになりますが、エラーが0や空欄に変わっただけなら、集計はずれたままです。\n\n大事なのは、エラーの種類を見分け、AIには原因と確かめ方を聞き、自分のExcelで確かめてから直すこと。直したあとは、エラー件数・0や空欄・手計算の3点で検算します。\n\n手順と依頼文はnoteにまとめています。\n詳しくはプロフィールのリンクから\n\n#生成AI #Excel #エクセル #業務効率化 #ChatGPT #仕事術 #事務職 #エクセル初心者 #AI活用 #働き方",
+      "ig_cta": "エラーは隠さず原因から直そう"
+    },
+    "writer": "claude",
+    "slug": "20261217-1753-9cf35d",
+    "created_at": "2026-12-17T17:53:42.797163+09:00",
+    "eyecatch": "20261217-1753-9cf35d-eyecatch.png",
+    "data_backed": true,
+    "topic": "Excelの#N/A・#VALUE!などのエラーを生成AIと直すとき、IFERRORで隠さず原因を見つけて検算する手順と依頼文",
+    "ig_images": [
+      "20261217-1753-9cf35d-ig-1.png",
+      "20261217-1753-9cf35d-ig-2.png",
+      "20261217-1753-9cf35d-ig-3.png",
+      "20261217-1753-9cf35d-ig-4.png",
+      "20261217-1753-9cf35d-ig-5.png",
+      "20261217-1753-9cf35d-ig-6.png",
+      "20261217-1753-9cf35d-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 64
   }
 ]
