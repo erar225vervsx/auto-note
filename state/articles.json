@@ -5049,7 +5049,9 @@
       "20261218-1753-edcf61-ig-6.png",
       "20261218-1753-edcf61-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 66
+    "status": "published",
+    "issue": 66,
+    "url": "https://note.com/ai_kakunin/n/nf4dd54993407",
+    "published_at": "2026-12-18T19:26:52.040016+09:00"
   }
 ]
