@@ -4968,5 +4968,86 @@
     ],
     "status": "awaiting_publish",
     "issue": 65
+  },
+  {
+    "title": "2つの一覧を生成AIで突き合わせる 漏れと重複を防ぐ5手順",
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "Excel",
+      "データ照合",
+      "事務職",
+      "業務効率化",
+      "仕事術"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "Excel 2つのリスト 突き合わせ 生成AI",
+    "review": {
+      "score": 82,
+      "reader": {
+        "score_before": 72,
+        "score_after": 88,
+        "fixed": [
+          "件数の検算で分かること・分からないことを分け、0の行の目視確認を追加",
+          "データを整える数式例と整えた後の確かめ方を追加",
+          "件数の数え方と空白行にコピーしない注意を追加",
+          "完了側のCOUNTIFとXLOOKUPの数式例・入れる列を明記",
+          "XLOOKUPが使えるバージョンを明記",
+          "冒頭とタイトルの言い過ぎを修正",
+          "会社のAI利用ルール確認を一言追加"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "XLOOKUP 関数(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/functions/xlookup-function"
+      },
+      {
+        "title": "Microsoft Excel で COUNTIF 関数を使用する(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/get-started/use-the-countif-function-in-microsoft-excel"
+      },
+      {
+        "title": "エラー値 #N/A を修正する方法(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/how-to-correct-a-n-a-error"
+      },
+      {
+        "title": "重複しない値を抽出する、または重複する値を削除する(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/Excel/get-started/filter-for-unique-values-or-remove-duplicate-values"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "申込一覧と完了一覧、請求先と入金の一覧。2つの表を見比べて「片方にしかない人」を探す作業、目で追うのは不安ですよね。\n\nかといって、社員番号や名前をそのまま生成AIに貼るのもためらわれます。\n\nAIには照合のやり方と数式の相談だけを頼み、照合はExcelで、最後は件数の足し算と目で検算する。この分担で進める5つの手順をnoteにまとめました。",
+        "2つの一覧を突き合わせたら、件数の足し算で検算しておくと安心です。\n\n申込一覧の件数 = 一致した件数 + 申込にしかない件数\n\nこれが合わなければ、重複や数式のコピー漏れを疑います。\n\nただし「00123」と「123」のように形がそろっていないまま照合すると、足し算は合っても一致を見逃します。「相手にない」と出た行は、何件か検索して本当にないかを目で確かめましょう。"
+      ],
+      "ig_points": [
+        "実データは貼らず、列名と架空の見本でAIに相談",
+        "社員番号など、1人1つの番号で照合する",
+        "元の列は残し、作業用の列で形をそろえる",
+        "照合と件数の計算はExcelに任せる",
+        "件数の足し算と「0」の行の目視で検算"
+      ],
+      "ig_caption": "2つの一覧を見比べて「片方にしかない人」を探す作業、目で追うのは不安ではありませんか。\n\n生成AIを相談役にして、Excelで突き合わせる5つの手順をまとめました。\n\n1. 何がそろえば同じ人かを決める\n2. 作業用の列で番号の形をそろえ、重複を探す\n3. 照合の数式をAIに作ってもらい、数行で試す\n4. 件数の足し算と目で検算する\n5. 不一致の理由を確かめてから対応する\n\nAIには個人情報を渡さず、計算はExcelで。\n\n詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #Excel #エクセル #データ照合 #事務職 #業務効率化 #仕事術 #AI活用 #事務の仕事",
+      "ig_cta": "次の突き合わせは件数の検算から"
+    },
+    "writer": "claude",
+    "slug": "20261218-1753-edcf61",
+    "created_at": "2026-12-18T17:53:14.074053+09:00",
+    "eyecatch": "20261218-1753-edcf61-eyecatch.png",
+    "data_backed": true,
+    "topic": "2つの一覧(申込と完了など)の突き合わせを、生成AIには照合方法と数式の相談だけを頼み、Excelで照合して件数の足し算と目視で検算する手順",
+    "ig_images": [
+      "20261218-1753-edcf61-ig-1.png",
+      "20261218-1753-edcf61-ig-2.png",
+      "20261218-1753-edcf61-ig-3.png",
+      "20261218-1753-edcf61-ig-4.png",
+      "20261218-1753-edcf61-ig-5.png",
+      "20261218-1753-edcf61-ig-6.png",
+      "20261218-1753-edcf61-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 66
   }
 ]
