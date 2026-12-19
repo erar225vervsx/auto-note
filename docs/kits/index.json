@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261219-1757-13927e",
+  "title": "生成AIの計算を信じる前に 数字の誤りを防ぐ5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2026-12-19T17:57:16.540715+09:00"
+ },
+ {
   "slug": "20261219-1153-c84431",
   "title": "生成AIにExcelマクロを書かせる 実行前に確かめる5手順",
   "status": "awaiting_publish",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-11-21T11:52:48.610421+09:00"
- },
- {
-  "slug": "20261120-1751-2309cf",
-  "title": "生成AI利用ルールを根付かせる 少人数職場の運用テンプレ集",
-  "status": "published",
-  "format": "paid",
-  "created_at": "2026-11-20T17:51:38.862653+09:00"
  }
 ]
