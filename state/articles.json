@@ -5053,5 +5053,88 @@
     "issue": 66,
     "url": "https://note.com/ai_kakunin/n/nf4dd54993407",
     "published_at": "2026-12-18T19:26:52.040016+09:00"
+  },
+  {
+    "title": "生成AIにExcelマクロを書かせる 実行前に確かめる5手順",
+    "tags": [
+      "生成AI",
+      "Excel",
+      "マクロ",
+      "VBA",
+      "業務効率化",
+      "ChatGPT",
+      "仕事術"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "生成AI Excel マクロ 作り方 注意点",
+    "review": {
+      "score": 82,
+      "reader": {
+        "score_before": 78,
+        "score_after": 88,
+        "fixed": [
+          "コードを貼る場所(標準モジュール)と.xlsm化・コンテンツの有効化を追記",
+          "毎月実行で止まる矛盾を月ごとのシート名に変更",
+          "テストで期待する結果(表記ゆれ・空白)を明記",
+          "テスト中は本番を閉じる・コピー作成を貼り付け前に移動",
+          "断定表現を弱め、危険語にDisplayAlerts・Sendを追加"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "Application.Undo メソッド (Excel)(Microsoft Learn)",
+        "url": "https://learn.microsoft.com/ja-jp/Office/vba/api/excel.application.undo"
+      },
+      {
+        "title": "Excel でサポートされているファイル形式(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/Excel/file-formats-that-are-supported-in-excel"
+      },
+      {
+        "title": "マクロ記録で作業を自動化する(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/Excel/automate-tasks-with-the-macro-recorder"
+      },
+      {
+        "title": "ダウンロードした「VBAマクロ」、Microsoftがデフォルトでブロックへ 2022年4月から順次適用(@IT)",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2202/16/news041.html"
+      },
+      {
+        "title": "「ChatGPT」にパワポのマクロを書かせてみた(窓の杜)",
+        "url": "https://forest.watch.impress.co.jp/docs/serial/offitech/1499899.html"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "生成AIに頼むと、Excelのマクロはすぐ出てきます。でも、何をするコードか分からないまま実行するのは怖いですよね。\n\nマクロでの変更は、Ctrl+Zの「元に戻す」に頼れません。だからこそ、実行前の確認が大事です。\n\n頼み方のメモ、危ない言葉の探し方、コピーと10行のデータでの試し方まで、プログラムに詳しくなくてもできる5つの手順をnoteにまとめました。",
+        "AIが書いたExcelマクロを貼ったら、実行前にCtrl+Fでこの言葉を探してみてください。\n\n・Delete(削除)\n・Clear / ClearContents(中身を消す)\n・Kill(ファイルを消す)\n・Save / Close(保存・閉じる)\n・ActiveSheet(いま開いているシートが対象)\n・On Error Resume Next(エラーを無視して進む)\n\n見つかったら「どのシートのどこに対して」行うのかを確かめる。迷う行は、その1行だけをAIに貼って「元に戻せない操作ですか」と聞くのが早いです。"
+      ],
+      "ig_points": [
+        "頼む前にシート名・範囲・してはいけないことを書く",
+        "コードの「すること・しないこと」を説明させる",
+        "Delete・Clear・Killなど危ない言葉を検索",
+        "本番は閉じ、コピーと10行のデータで検算",
+        "実行前に日付入りコピー、.xlsmで保存"
+      ],
+      "ig_caption": "生成AIにExcelマクロを書いてもらったとき、実行前に確かめる5つの手順です。\n\nマクロでの変更は「元に戻す」に頼れないので、試す順番が大切です。頼み方のメモ、コードの説明のさせ方、危ない言葉の探し方、コピーでの試し方、本番前の準備までをまとめました。\n\nプログラムを読めなくても、確かめる場所が分かれば事故は減らせます。\n\n詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #Excel #マクロ #VBA #業務効率化 #仕事術 #事務職 #エクセル初心者 #AI活用",
+      "ig_cta": "実行前の5分が、表を守ります"
+    },
+    "writer": "claude",
+    "slug": "20261219-1153-c84431",
+    "created_at": "2026-12-19T11:53:15.681259+09:00",
+    "eyecatch": "20261219-1153-c84431-eyecatch.png",
+    "data_backed": true,
+    "topic": "生成AIに作らせたExcel VBAマクロを、実行前に依頼メモ・説明・危険語検索・コピーでの検算・本番前の保存で確かめる手順",
+    "ig_images": [
+      "20261219-1153-c84431-ig-1.png",
+      "20261219-1153-c84431-ig-2.png",
+      "20261219-1153-c84431-ig-3.png",
+      "20261219-1153-c84431-ig-4.png",
+      "20261219-1153-c84431-ig-5.png",
+      "20261219-1153-c84431-ig-6.png",
+      "20261219-1153-c84431-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 67
   }
 ]
