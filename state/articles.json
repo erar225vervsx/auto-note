@@ -5285,8 +5285,10 @@
       "20261220-1156-ad9a1d-ig-6.png",
       "20261220-1156-ad9a1d-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 69
+    "status": "published",
+    "issue": 69,
+    "url": "https://note.com/ai_kakunin/n/nac5ab207dd51",
+    "published_at": "2026-12-20T19:25:31.566462+09:00"
   },
   {
     "title": "生成AIでExcel数式 場面別プロンプト10本と検算リスト",
