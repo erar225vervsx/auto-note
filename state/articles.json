@@ -5444,8 +5444,10 @@
       "20261221-1151-44f1c4-ig-6.png",
       "20261221-1151-44f1c4-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 71
+    "status": "published",
+    "issue": 71,
+    "url": "https://note.com/ai_kakunin/n/n5b5438331d4d",
+    "published_at": "2026-12-21T19:25:22.143705+09:00"
   },
   {
     "title": "生成AIの社内勉強会キット 60分の台本と演習8題",
