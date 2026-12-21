@@ -5363,5 +5363,88 @@
     "issue": 70,
     "url": "https://note.com/ai_kakunin/n/n6fa97be4545b",
     "published_at": "2026-12-20T19:27:35.475621+09:00"
+  },
+  {
+    "title": "生成AIが文字数を守らないとき 制限内に収める5手順",
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "AI活用",
+      "業務効率化",
+      "仕事術",
+      "文章術",
+      "プロンプト"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "生成AI 文字数 守らない",
+    "review": {
+      "score": 84,
+      "reader": {
+        "score_before": 84,
+        "score_after": 93,
+        "fixed": [
+          "削らせたあとにもう一度数える手順を追加",
+          "「残り10字」を「超えているのが10字」に修正",
+          "Wordの文字数に改行が入るとは限らない注意を追加",
+          "具体例に依頼文を加え、直した例を96字に更新",
+          "補助金の手引きの例に2025年と明記"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "トークンの説明と数え方(OpenAI ヘルプセンター)",
+        "url": "https://help.openai.com/ja-jp/articles/4936856-what-are-tokens-and-how-to-count-them"
+      },
+      {
+        "title": "Controlling the length of OpenAI model responses(OpenAI ヘルプセンター)",
+        "url": "https://help.openai.com/en/articles/5072518-controlling-the-length-of-openai-model-responses"
+      },
+      {
+        "title": "LEN function(Microsoft サポート)",
+        "url": "https://support.microsoft.com/en-us/Excel/functions/len-function"
+      },
+      {
+        "title": "Wordで文字数指定の原稿を書く(文字数をカウントする)(@IT)",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2310/30/news021.html"
+      },
+      {
+        "title": "小規模事業者持続化補助金<一般型> 申請システム操作手引き(第17回・商工会議所地区)",
+        "url": "https://r6.jizokukahojokin.info/doc/r6_koubomanual_ip0501.pdf"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "生成AIに「400字以内で」と頼んだのに超えている。「短くして」と言い直すと、今度は大事な条件が消えている。\n\n生成AIは、文字数を正確に数えるのが苦手です。文末の「(398文字)」という自己申告も、実際の数とは限りません。\n\nそこで、数えるのは道具、何を残すか決めるのは人、と分担する5つの手順をまとめました。138字の紹介文を100字以内に縮める例と、そのまま使える依頼文つきです。",
+        "生成AIの文章が文字数を超えたとき、「もっと短く」の代わりに伝えたい3つのこと。\n\n1. あと何文字減らすか(例:40〜60字)\n2. どこから削るか(前置き→繰り返し→長い言い回し)\n3. 変えずに残すこと(金額・期限・条件)\n\n返ってきたら、WordかExcelでもう一度数えます。\n\n「原則」「税込」「まで」「以上」は、短くても削ると意味が変わる言葉。最後に自分の目で確かめておくと安心です。"
+      ],
+      "ig_points": [
+        "AIの「○文字です」という自己申告は使わない",
+        "空白・改行・画像も数えるか先に確かめる",
+        "頼む前に「必ず残すこと」を書き出す",
+        "上限の8〜9割の長さで頼む",
+        "「あと○字」と削る順番を伝え、数え直す"
+      ],
+      "ig_caption": "「400字以内で」と頼んだのに、返ってきた文章が超えている。短くしてもらうと、今度は大事な条件が消えている。\n\n生成AIは、文字数を正確に数えるのが苦手です。\n\n今回の記事では、\n・提出先の数え方の確かめ方\n・残すことと削ることの分け方\n・少し短めに頼む依頼文\n・WordとExcelでの数え方\n・超えた分の削り方\nを5つの手順にまとめました。138字の紹介文を100字以内に縮める例もあります。\n\n詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #AI活用 #業務効率化 #仕事術 #文章術 #プロンプト #文字数制限 #事務職 #Excel",
+      "ig_cta": "数えるのは道具、決めるのは自分"
+    },
+    "writer": "claude",
+    "slug": "20261221-1151-44f1c4",
+    "created_at": "2026-12-21T11:51:55.371388+09:00",
+    "eyecatch": "20261221-1151-44f1c4-eyecatch.png",
+    "data_backed": true,
+    "topic": "生成AIが文字数指定を守らないとき、数え方の確認→残すことの仕分け→短めの依頼→道具で計測→超過分を順番を決めて削る、の5手順で制限内に収める方法",
+    "ig_images": [
+      "20261221-1151-44f1c4-ig-1.png",
+      "20261221-1151-44f1c4-ig-2.png",
+      "20261221-1151-44f1c4-ig-3.png",
+      "20261221-1151-44f1c4-ig-4.png",
+      "20261221-1151-44f1c4-ig-5.png",
+      "20261221-1151-44f1c4-ig-6.png",
+      "20261221-1151-44f1c4-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 71
   }
 ]

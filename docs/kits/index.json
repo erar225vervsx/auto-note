@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261221-1151-44f1c4",
+  "title": "生成AIが文字数を守らないとき 制限内に収める5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2026-12-21T11:51:55.371388+09:00"
+ },
+ {
   "slug": "20261220-1753-356562",
   "title": "生成AIでExcel数式 場面別プロンプト10本と検算リスト",
   "status": "published",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-11-22T17:53:33.844696+09:00"
- },
- {
-  "slug": "20261122-1152-5ab288",
-  "title": "生成AIの回答が毎回違って困るとき 仕事で使える安定させ方",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-11-22T11:52:17.882947+09:00"
  }
 ]
