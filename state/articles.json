@@ -5680,7 +5680,9 @@
       "20261222-1752-f9db60-ig-6.png",
       "20261222-1752-f9db60-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 74
+    "status": "published",
+    "issue": 74,
+    "url": "https://note.com/ai_kakunin/n/n7d3762880f05",
+    "published_at": "2026-12-22T19:27:46.749487+09:00"
   }
 ]
