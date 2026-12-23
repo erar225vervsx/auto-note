@@ -5761,8 +5761,10 @@
       "20261223-1155-af8ad3-ig-6.png",
       "20261223-1155-af8ad3-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 75
+    "status": "published",
+    "issue": 75,
+    "url": "https://note.com/ai_kakunin/n/ncf6f442aa8b7",
+    "published_at": "2026-12-23T19:25:13.632445+09:00"
   },
   {
     "title": "生成AIで条件付き書式を作る 色付けの誤りを防ぐ5手順",
