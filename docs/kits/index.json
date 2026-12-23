@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261223-1752-6b6022",
+  "title": "生成AIで条件付き書式を作る 色付けの誤りを防ぐ5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2026-12-23T17:52:09.311087+09:00"
+ },
+ {
   "slug": "20261223-1155-af8ad3",
   "title": "Excelの入力ミスを生成AIで防ぐ 入力規則を作る5手順",
   "status": "awaiting_publish",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-11-25T11:52:31.026579+09:00"
- },
- {
-  "slug": "20261124-1753-5a3ae1",
-  "title": "生成AIで英文メールを作る 誤解を防ぐ確認6ステップ",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-11-24T17:53:40.925119+09:00"
  }
 ]
