@@ -5842,5 +5842,96 @@
     "issue": 76,
     "url": "https://note.com/ai_kakunin/n/nc35fa9568d45",
     "published_at": "2026-12-23T19:26:54.319332+09:00"
+  },
+  {
+    "title": "生成AIで氏名や住所を列に分ける 例外で崩れない5手順",
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "Excel",
+      "業務効率化",
+      "名簿管理",
+      "関数",
+      "仕事術"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "Excel 氏名 分割 生成AI",
+    "review": {
+      "score": 80,
+      "reader": {
+        "score_before": 76,
+        "score_after": 91,
+        "fixed": [
+          "TEXTBEFORE/TEXTAFTERの数式例と部品ごとの説明を追加",
+          "名だけ空欄の件数の説明を正しく修正",
+          "つなげ直し確認の式にTRIMを入れた",
+          "TEXTSPLITのスピルと#SPILL!を追記",
+          "住所用の依頼文と都道府県の確認式を追加"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "TEXTSPLIT function (Microsoft Support)",
+        "url": "https://support.microsoft.com/en-us/excel/textsplit-function"
+      },
+      {
+        "title": "TEXTBEFORE function (Microsoft Support)",
+        "url": "https://support.microsoft.com/en-us/excel/textbefore-function"
+      },
+      {
+        "title": "SEARCH 関数 (Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/functions/search-function"
+      },
+      {
+        "title": "関数を使用してテキストを複数の列に分割する (Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/Excel/split-text-into-different-columns-with-functions"
+      },
+      {
+        "title": "Split text into different columns with the Convert Text to Columns Wizard (Microsoft Support)",
+        "url": "https://support.microsoft.com/en-us/office/split-text-into-different-columns-30b14928-5550-41f5-97ca-7a3e9c363ed7"
+      },
+      {
+        "title": "住所処理に便利、キー一発でExcelのセル内容を自動的に分割/結合(@IT)",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/1909/30/news025.html"
+      },
+      {
+        "title": "氏名のセルを姓と名の2つのセルに分けたい/結合したい(キヤノン)",
+        "url": "https://canon.jp/business/solution/smb/tips/excel/customer/03"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "名簿の氏名を姓と名に分ける数式、生成AIに頼むと上の数行はうまくいくのに、下のほうで崩れていることがあります。\n\n原因の多くは、全角スペース・スペースなし・空欄といった「例外」の行です。\n\n頼む前に例外を洗い出し、「スペースがない行は分けずに残す」など扱い方を決めてから頼む。返ってきた式は例外だけを集めた試験用の行で確かめる。そんな5つの手順をnoteにまとめました。",
+        "生成AIが作った分割の数式を全行にコピーしたら、終わりにする前に「数」で確かめるのがおすすめです。\n\n・分けた列にエラーが何件あるか\n・元の氏名があるのに名だけ空欄の行が何件あるか\n・姓と名をつなげ直すと元の氏名と一致するか\n\n目で全行を見なくても、怪しい行だけを抜き出せます。名だけ空欄の件数が思ったより多ければ、どこかで前提が崩れています。"
+      ],
+      "ig_points": [
+        "頼む前にデータの例外を洗い出す",
+        "例外ごとの扱い方を自分で決めて伝える",
+        "返ってきた数式を部品に分けて読む",
+        "例外だけの試験用の行で確かめる",
+        "エラーや空欄の件数を数で確かめる"
+      ],
+      "ig_caption": "名簿の氏名を姓と名に分ける、住所から都道府県を取り出す。生成AIに数式を頼めばすぐ出てきますが、全角スペースやスペースのない行、空欄が混ざると、下のほうで崩れていることがあります。\n\n崩れないコツは、数式を頼む前に例外を洗い出し、「スペースがない行は分けずに残す」など扱い方を自分で決めて伝えること。そして返ってきた式は、例外だけを集めた試験用の行と、エラーや空欄の件数で確かめることです。\n\n数式の例と、確認に使える式もまとめました。詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #Excel #エクセル #業務効率化 #名簿管理 #Excel関数 #事務職 #仕事術 #AI活用",
+      "ig_cta": "分ける前に、まず例外探しから"
+    },
+    "writer": "claude",
+    "slug": "20261224-1153-06606e",
+    "created_at": "2026-12-24T11:53:40.170166+09:00",
+    "eyecatch": "20261224-1153-06606e-eyecatch.png",
+    "data_backed": true,
+    "topic": "生成AIにExcelで氏名・住所を分割する数式を作らせるとき、全角スペースや空欄などの例外で崩れないよう、例外の洗い出し・扱い方の指定・数式の読み方・試験用の行・件数確認で進める手順",
+    "ig_images": [
+      "20261224-1153-06606e-ig-1.png",
+      "20261224-1153-06606e-ig-2.png",
+      "20261224-1153-06606e-ig-3.png",
+      "20261224-1153-06606e-ig-4.png",
+      "20261224-1153-06606e-ig-5.png",
+      "20261224-1153-06606e-ig-6.png",
+      "20261224-1153-06606e-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 77
   }
 ]
