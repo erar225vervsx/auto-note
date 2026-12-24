@@ -5931,8 +5931,10 @@
       "20261224-1153-06606e-ig-6.png",
       "20261224-1153-06606e-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 77
+    "status": "published",
+    "issue": 77,
+    "url": "https://note.com/ai_kakunin/n/nbe00d03f35b9",
+    "published_at": "2026-12-24T19:25:36.746986+09:00"
   },
   {
     "title": "生成AIで作ったCSVが文字化け 先頭の0も守る5手順",
