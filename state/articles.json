@@ -5933,5 +5933,96 @@
     ],
     "status": "awaiting_publish",
     "issue": 77
+  },
+  {
+    "title": "生成AIで作ったCSVが文字化け 先頭の0も守る5手順",
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "Excel",
+      "CSV",
+      "文字化け",
+      "業務効率化",
+      "仕事術"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "CSV 文字化け Excel 生成AI",
+    "review": {
+      "score": 80,
+      "reader": {
+        "score_before": 78,
+        "score_after": 88,
+        "fixed": [
+          "0を守るのはExcel側の手順4と明記し頼み方を修正",
+          "AIが申告する行数は誤ることがあると注記",
+          "元のCSVをメモ帳で確かめる方法を追加",
+          "生成AIが確かめられない範囲を正確に言い直した",
+          "@ITの引用表現を出典に合わせた"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "Excel CSV形式ファイルにおける今どきUTF-8文字コード問題の傾向と対策(@IT)",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2112/20/news026.html"
+      },
+      {
+        "title": "先頭のゼロおよび大きい数値の保持(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/excel/keeping-leading-zeros-and-large-numbers"
+      },
+      {
+        "title": "Set automatic data conversions(Microsoft Support)",
+        "url": "https://support.microsoft.com/en-gb/excel/set-automatic-data-conversions"
+      },
+      {
+        "title": "テキスト (.txt または .csv) ファイルのインポートまたはエクスポート(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/Excel/get-started/import-or-export-text-txt-or-csv-files"
+      },
+      {
+        "title": "財務省 統計に関するFAQ(CSVファイルの文字化け・先頭の0)",
+        "url": "https://www.mof.go.jp/faq/statistics/12ua.htm"
+      },
+      {
+        "title": "ChatGPTの文字化けを解決!Excelとグラフの対策プロンプト",
+        "url": "https://aiagent-navi.com/generation-ai/chatgpt-text-encoding-fix/"
+      },
+      {
+        "title": "ダウンロードしたCSVデータの文字化けなく確認する方法(Channel Talk)",
+        "url": "https://docs.channel.io/helprecore/ja/articles/r0165-a52238e1"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "生成AIに作ってもらったCSVをExcelで開いたら、日本語が記号だらけ。社員番号の「00123」が「123」に。\n\nどちらも、CSVをダブルクリックで開いたときにExcelが中身を推測して起きる崩れです。しかも0が消えたまま上書きすると戻せません。\n\n元データのコピーを残す、生成AIに出力の形を指定する、取り込み機能で文字コードを選ぶ、番号の列をテキストにする、行数と桁数を数える。5つの手順をnoteにまとめました。",
+        "CSVをExcelに読み込んだあと、壊れていないかは「数」で確かめるのが早いです。\n\n・見出しを除いた行数が、元のシステムの件数と合うか\n・社員番号など桁数が決まった列に、桁数の違う行がないか\n・最初と最後の数行が、メモ帳で開いた元のCSVと同じか\n\n先頭の0が消えた行や、カンマで列がずれた行は、目で全行を見るより数えたほうが見つかります。"
+      ],
+      "ig_points": [
+        "CSVはダブルクリックで開かない",
+        "元データのコピーを先に残す",
+        "生成AIにBOM付きUTF-8を指定する",
+        "取り込み機能で文字コードを選ぶ",
+        "番号の列はテキストにして数で確認"
+      ],
+      "ig_caption": "生成AIで作ったCSVをExcelで開いたら文字化けしていた。社員番号の先頭の0が消えていた。CSVを受け渡すと起きやすいトラブルです。\n\n原因は、ダブルクリックで開いたときにExcelが文字コードや列の種類を推測すること。0が消えたまま上書き保存すると元に戻せません。\n\n元データのコピーを残し、[データ]タブの[テキストまたはCSVから]で文字コードを選び、番号の列はテキストに指定する。最後に行数と桁数を数で確かめる。生成AIへの頼み方の例と確認の式もまとめました。詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #Excel #エクセル #CSV #文字化け #業務効率化 #事務職 #仕事術 #AI活用",
+      "ig_cta": "開く前に、まず元データのコピーを"
+    },
+    "writer": "claude",
+    "slug": "20261224-1753-5dbd59",
+    "created_at": "2026-12-24T17:53:21.689305+09:00",
+    "eyecatch": "20261224-1753-5dbd59-eyecatch.png",
+    "data_backed": true,
+    "topic": "生成AIで作る・生成AIに渡すCSVをExcelで扱うとき、文字化けと先頭の0の消失を防ぐため、元データの保全・出力形式の指定・取り込み機能での文字コード選択・列のテキスト化・行数と桁数の確認で進める手順",
+    "ig_images": [
+      "20261224-1753-5dbd59-ig-1.png",
+      "20261224-1753-5dbd59-ig-2.png",
+      "20261224-1753-5dbd59-ig-3.png",
+      "20261224-1753-5dbd59-ig-4.png",
+      "20261224-1753-5dbd59-ig-5.png",
+      "20261224-1753-5dbd59-ig-6.png",
+      "20261224-1753-5dbd59-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 78
   }
 ]
