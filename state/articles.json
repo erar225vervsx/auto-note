@@ -6176,5 +6176,86 @@
     "issue": 80,
     "url": "https://note.com/ai_kakunin/n/na175d6a7f4e1",
     "published_at": "2026-12-25T19:32:56.258617+09:00"
+  },
+  {
+    "title": "生成AIで業務フロー図を作る 分岐の抜けを防ぐ5手順",
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "業務フロー",
+      "フローチャート",
+      "業務効率化",
+      "仕事術",
+      "AI活用",
+      "業務改善"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "生成AI 業務フロー図 作り方",
+    "review": {
+      "score": 82,
+      "reader": {
+        "score_before": 78,
+        "score_after": 90,
+        "fixed": [
+          "冒頭をAIの図の落とし穴から始めた",
+          "手順表と分岐追記の具体例を追加",
+          "draw.ioの開き方・メニュー経路を公式どおりに修正",
+          "SmartArtの向き不向きを筆者の考えとして明記",
+          "図形IDとendの注意を公式の説明に合わせた",
+          "担当者への確認依頼文の例を追加"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "Mermaid diagrams(draw.io 公式マニュアル)",
+        "url": "https://www.drawio.com/docs/manual/mermaid/"
+      },
+      {
+        "title": "draw.io 公式サイト",
+        "url": "https://www.drawio.com/"
+      },
+      {
+        "title": "Flowcharts - Basic Syntax(Mermaid 公式ドキュメント)",
+        "url": "https://mermaid.js.org/syntax/flowchart.html"
+      },
+      {
+        "title": "SmartArt グラフィックを作成する(Microsoft サポート)",
+        "url": "https://support.microsoft.com/ja-JP/Office/graphics-visuals/create-a-smartart-graphic-from-scratch"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "生成AIに「この業務のフロー図を作って」と頼むと、整った図はすぐ出てきます。\n\nでも職場の人に見せたら「差し戻しのときは?」と聞かれて詰まる。AIの図は、例外が消えたり、説明していない手順が推測で足されたりしがちです。\n\n図の前に担当付きの手順表を作り、分かれ道は確かめてから入れ、最後は実際の1件でたどる。その5手順をnoteにまとめました。",
+        "生成AIで業務フロー図を作るときのコツ。\n\n分かれ道の候補をAIに挙げてもらうとき、「私の説明にあったもの」と「あなたの推測」を分けて書いてもらうこと。\n\n推測の分岐をそのまま図に入れると、読んだ人が実在しないルールを信じてしまいます。推測の分は、自分の経験か担当者への確認で決めてから入れましょう。"
+      ],
+      "ig_points": [
+        "図の前に担当付きの手順表を作る",
+        "分岐の候補は推測と説明ありを分ける",
+        "推測の分岐は確かめてから図に入れる",
+        "Mermaidのコードを書かせて図にする",
+        "実際の1件で図をたどって抜けを探す"
+      ],
+      "ig_caption": "生成AIに業務フロー図を頼むと、整った図はすぐ出てきます。でも差し戻しや承認者の不在といった「いつもと違うとき」の流れが消えていたり、説明していない手順が推測で足されていたりしがちです。\n\n図の前に担当付きの手順表を作る、分かれ道は確かめてから入れる、Mermaidのコードを書かせてdraw.ioなどで図にする、最後は実際の1件でたどって担当者に見てもらう。その5手順をまとめました。\n\n詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #業務フロー #フローチャート #業務効率化 #仕事術 #AI活用 #業務改善 #引き継ぎ #事務仕事",
+      "ig_cta": "図を作るのはAI、確かめるのは人"
+    },
+    "writer": "claude",
+    "slug": "20261226-1153-567db8",
+    "created_at": "2026-12-26T11:53:24.000992+09:00",
+    "eyecatch": "20261226-1153-567db8-eyecatch.png",
+    "data_backed": true,
+    "topic": "生成AIで業務フロー図を作る際、手順表→分岐の確認→Mermaidコード→draw.ioで図化→現場と突き合わせ、で例外や推測の混入を防ぐ手順",
+    "ig_images": [
+      "20261226-1153-567db8-ig-1.png",
+      "20261226-1153-567db8-ig-2.png",
+      "20261226-1153-567db8-ig-3.png",
+      "20261226-1153-567db8-ig-4.png",
+      "20261226-1153-567db8-ig-5.png",
+      "20261226-1153-567db8-ig-6.png",
+      "20261226-1153-567db8-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 81
   }
 ]
