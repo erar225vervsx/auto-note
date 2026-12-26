@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261226-1757-8de2d5",
+  "title": "会議の文字起こしを生成AIで整える 発言を変えない5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2026-12-26T17:57:03.538108+09:00"
+ },
+ {
   "slug": "20261226-1153-567db8",
   "title": "生成AIで業務フロー図を作る 分岐の抜けを防ぐ5手順",
   "status": "awaiting_publish",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-11-27T13:10:47.278539+09:00"
- },
- {
-  "slug": "20261127-1306-a5a6fe",
-  "title": "生成AIで人事評価の自己評価を書く 盛らず埋もれない5手順",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-11-27T13:06:33.335105+09:00"
  }
 ]
