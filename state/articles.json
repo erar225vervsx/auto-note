@@ -6343,7 +6343,9 @@
       "20261226-1757-8de2d5-ig-6.png",
       "20261226-1757-8de2d5-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 82
+    "status": "published",
+    "issue": 82,
+    "url": "https://note.com/ai_kakunin/n/nada3cb9b6855",
+    "published_at": "2026-12-26T19:27:08.401311+09:00"
   }
 ]
