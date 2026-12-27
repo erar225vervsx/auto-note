@@ -6420,8 +6420,10 @@
       "20261227-1152-0c3a22-ig-6.png",
       "20261227-1152-0c3a22-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 83
+    "status": "published",
+    "issue": 83,
+    "url": "https://note.com/ai_kakunin/n/nbfe9670bc968",
+    "published_at": "2026-12-27T19:25:41.413500+09:00"
   },
   {
     "title": "Excelの重複を生成AIと整理する 必要な行を消さない5手順",
