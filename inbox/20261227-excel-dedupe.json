@@ -29,14 +29,6 @@
   },
   "sources": [
     {
-      "title": "重複しない値を抽出する、または重複する値を削除する(Microsoft サポート)",
-      "url": "https://support.microsoft.com/ja-JP/Excel/get-started/filter-for-unique-values-or-remove-duplicate-values"
-    },
-    {
-      "title": "UNIQUE function(Microsoft Support)",
-      "url": "https://support.microsoft.com/en-us/excel/unique-function"
-    },
-    {
       "title": "TRIM function(Microsoft Support)",
       "url": "https://support.microsoft.com/en-us/excel/trim-function"
     }
