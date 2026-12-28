@@ -6569,8 +6569,10 @@
       "20261228-1153-babd78-ig-6.png",
       "20261228-1153-babd78-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 86
+    "status": "published",
+    "issue": 86,
+    "url": "https://note.com/ai_kakunin/n/nbaa16ecbb150",
+    "published_at": "2026-12-28T19:25:33.501216+09:00"
   },
   {
     "title": "生成AIに正規表現を作らせる 置換ミスを防ぐ5手順",
