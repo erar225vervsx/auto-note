@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261228-1153-babd78",
+  "title": "生成AIで仕事の計画と振り返り 場面別プロンプト10本と点検表",
+  "status": "awaiting_publish",
+  "format": "paid",
+  "created_at": "2026-12-28T11:53:54.874458+09:00"
+ },
+ {
   "slug": "20261227-1753-40c0fd",
   "title": "Excelの重複を生成AIと整理する 必要な行を消さない5手順",
   "status": "published",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-11-28T17:53:22.809985+09:00"
- },
- {
-  "slug": "20261128-1154-b48e43",
-  "title": "生成AIでビジネスメール 場面別プロンプト10本と確認表",
-  "status": "published",
-  "format": "paid",
-  "created_at": "2026-11-28T11:54:50.211277+09:00"
  }
 ]
