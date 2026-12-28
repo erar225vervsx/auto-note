@@ -6571,5 +6571,94 @@
     ],
     "status": "awaiting_publish",
     "issue": 86
+  },
+  {
+    "title": "生成AIに正規表現を作らせる 置換ミスを防ぐ5手順",
+    "tags": [
+      "生成AI",
+      "ChatGPT",
+      "正規表現",
+      "Excel",
+      "Googleスプレッドシート",
+      "業務効率化",
+      "表記ゆれ"
+    ],
+    "format": "free",
+    "price": 0,
+    "keyword": "生成AI 正規表現 置換",
+    "review": {
+      "score": 80,
+      "reader": {
+        "score_before": 74,
+        "score_after": 88,
+        "fixed": [
+          "Excelの日付セルは数値で正規表現が当たらない注意を追加",
+          "除外できる完成形の数式と各部分の説明を追加",
+          "\\dと{1,2}の説明を追加",
+          "根拠のない断定を弱め¥記号の説明を正確に",
+          "変えてはいけない例を当たりやすい枝番付き番号に差し替え",
+          "テスト表は文字列で入力する注意とTEXT/VALUEの対処を追記",
+          "依頼文のひな形を追加"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "title": "REGEXREPLACE 関数(Microsoft サポート)",
+        "url": "https://support.microsoft.com/en-us/excel/regexreplace-function"
+      },
+      {
+        "title": "検索でワイルドカード文字を使用する(Microsoft サポート)",
+        "url": "https://support.microsoft.com/en-US/excel/using-wildcard-characters-in-searches"
+      },
+      {
+        "title": "REGEXREPLACE(Google ドキュメント エディタ ヘルプ)",
+        "url": "https://support.google.com/docs/answer/3098245?hl=en"
+      },
+      {
+        "title": "REGEXMATCH(Google ドキュメント エディタ ヘルプ)",
+        "url": "https://support.google.com/docs/answer/3098292?hl=en-GB"
+      },
+      {
+        "title": "RE2 (software)(Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/RE2_(software)"
+      },
+      {
+        "title": "【Excel新関数】難問「表記ゆれ」を秒で解決。正規表現関数の基本と実践レシピ(@IT)",
+        "url": "https://atmarkit.itmedia.co.jp/ait/articles/2604/27/news015.html"
+      }
+    ],
+    "sns": {
+      "threads_posts": [
+        "表記ゆれを一括で直そうと、生成AIに正規表現を作ってもらったら、書類番号の中の日付まで書き換わっていた。そんな「変えすぎ」を防ぐ段取りをnoteにまとめました。\n\n使う場所を最初に伝える、「変えてはいけない例」も一緒に渡す、テスト用の表で試してから本番に使う。正規表現を覚えていなくても、確かめ方さえ決めておけば安全に使えます。そのまま使える依頼文のひな形も載せています。",
+        "生成AIに正規表現を頼むときのコツをひとつ。\n\n「変えたい例」だけでなく「変えてはいけない例」も渡すことです。たとえば日付をそろえたいなら、「2026/1/5」と一緒に「No.2026/1/5-A」のような書類番号も並べておく。\n\nそして返ってきた式は、その例を全部入れたテスト用の表で試す。変えてはいけない例が変わっていたら、その結果を貼って直してもらう。これだけで一括置換の事故はぐっと見つけやすくなります。"
+      ],
+      "ig_points": [
+        "最初に使う場所(Excel等)を伝える",
+        "変えない例も一緒に渡す",
+        "各部分の意味を1行ずつ説明させる",
+        "テスト用の表で試してから使う",
+        "元の列を残し変わった行数を数える"
+      ],
+      "ig_caption": "表記ゆれを直そうと生成AIに正規表現を作ってもらったら、直してはいけない番号まで書き換わっていた。一括置換は、間違いも一度に広がります。\n\n正規表現を覚えなくても、段取りで防げます。\n・使う場所(Excel/スプレッドシート/エディタ)を最初に伝える\n・「変える例」と「変えてはいけない例」を並べて渡す\n・各部分の意味を説明させて読む\n・テスト用の表で試す\n・元の列を残し、変わった行数を確かめてから確定する\n\nExcelとGoogleスプレッドシートでは使える書き方が違う点や、そのまま使える依頼文のひな形も記事にまとめました。\n\n詳しくはプロフィールのリンクから\n\n#生成AI #ChatGPT #正規表現 #Excel #Googleスプレッドシート #業務効率化 #表記ゆれ #事務職 #仕事術 #データ整理",
+      "ig_cta": "置換の前に、変えない例を3つ"
+    },
+    "writer": "claude",
+    "slug": "20261228-1753-9cbfec",
+    "created_at": "2026-12-28T17:53:24.472454+09:00",
+    "eyecatch": "20261228-1753-9cbfec-eyecatch.png",
+    "data_backed": true,
+    "topic": "生成AIに正規表現を作らせて表記ゆれを一括置換するとき、変えてはいけない箇所まで変える事故を防ぐ手順(使う場所の指定、変える例・変えない例、説明の確認、テスト表、変化件数の確認)",
+    "ig_images": [
+      "20261228-1753-9cbfec-ig-1.png",
+      "20261228-1753-9cbfec-ig-2.png",
+      "20261228-1753-9cbfec-ig-3.png",
+      "20261228-1753-9cbfec-ig-4.png",
+      "20261228-1753-9cbfec-ig-5.png",
+      "20261228-1753-9cbfec-ig-6.png",
+      "20261228-1753-9cbfec-ig-7.png"
+    ],
+    "status": "awaiting_publish",
+    "issue": 87
   }
 ]
