@@ -6738,8 +6738,10 @@
       "20261229-1154-75c264-ig-6.png",
       "20261229-1154-75c264-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 88
+    "status": "published",
+    "issue": 88,
+    "url": "https://note.com/ai_kakunin/n/nb7847aa0d2e4",
+    "published_at": "2026-12-29T19:27:55.587448+09:00"
   },
   {
     "title": "長い資料を生成AIで要約する 大事な条件を落とさない5手順",
