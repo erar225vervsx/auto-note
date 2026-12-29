@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261229-1752-4ae18f",
+  "title": "長い資料を生成AIで要約する 大事な条件を落とさない5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2026-12-29T17:52:47.321565+09:00"
+ },
+ {
   "slug": "20261229-1154-75c264",
   "title": "生成AIでExcelデータ整理 場面別プロンプト10本と点検表",
   "status": "awaiting_publish",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-11-30T11:52:38.024245+09:00"
- },
- {
-  "slug": "20261129-1752-ab68b5",
-  "title": "生成AIで仕事をタスクに分解する 予定倒れを防ぐ5手順",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-11-29T17:52:54.003114+09:00"
  }
 ]
