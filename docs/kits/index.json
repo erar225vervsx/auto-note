@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261230-1752-b889cc",
+  "title": "返信がない相手への催促メールを生成AIで 角を立てない5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2026-12-30T17:52:47.080578+09:00"
+ },
+ {
   "slug": "20261230-1152-8ad122",
   "title": "ミスのお詫びメールを生成AIで作る 言い訳に見せない5手順",
   "status": "awaiting_publish",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-12-01T11:56:45.223585+09:00"
- },
- {
-  "slug": "20261130-1753-7d6ad2",
-  "title": "年末の挨拶メールを生成AIで作る 一斉送信に見えない5手順",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-11-30T17:53:11.011009+09:00"
  }
 ]
