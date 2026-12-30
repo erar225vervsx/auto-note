@@ -6895,8 +6895,10 @@
       "20261230-1152-8ad122-ig-6.png",
       "20261230-1152-8ad122-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 90
+    "status": "published",
+    "issue": 90,
+    "url": "https://note.com/ai_kakunin/n/n26ed6367df00",
+    "published_at": "2026-12-30T19:25:23.594971+09:00"
   },
   {
     "title": "返信がない相手への催促メールを生成AIで 角を立てない5手順",
