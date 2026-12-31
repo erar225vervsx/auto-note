@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20261231-1753-94b1d3",
+  "title": "商談後のお礼メールを生成AIで作る 定型文に見せない5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2026-12-31T17:53:11.285378+09:00"
+ },
+ {
   "slug": "20261231-1153-7cac1b",
   "title": "生成AIで求人票を書く 誤解と差別表現を防ぐ5手順",
   "status": "awaiting_publish",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-12-02T11:53:56.641976+09:00"
- },
- {
-  "slug": "20261201-1753-6f2c09",
-  "title": "生成AIでアイデア出し ありきたりで終わらせない5手順",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-12-01T17:53:33.757998+09:00"
  }
 ]
