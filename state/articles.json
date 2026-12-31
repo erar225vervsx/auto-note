@@ -7061,8 +7061,10 @@
       "20261231-1153-7cac1b-ig-6.png",
       "20261231-1153-7cac1b-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 92
+    "status": "published",
+    "issue": 92,
+    "url": "https://note.com/ai_kakunin/n/nc0d68811ed50",
+    "published_at": "2026-12-31T19:25:39.914284+09:00"
   },
   {
     "title": "商談後のお礼メールを生成AIで作る 定型文に見せない5手順",
