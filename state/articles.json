@@ -7212,8 +7212,10 @@
       "20270101-1152-cc2bb1-ig-6.png",
       "20270101-1152-cc2bb1-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 94
+    "status": "published",
+    "issue": 94,
+    "url": "https://note.com/ai_kakunin/n/n17cdba8cee44",
+    "published_at": "2027-01-01T19:25:25.512558+09:00"
   },
   {
     "title": "生成AIの使用記録を残す あとで説明できる5手順",
