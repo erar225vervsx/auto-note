@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20270101-1752-407413",
+  "title": "生成AIの使用記録を残す あとで説明できる5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2027-01-01T17:52:39.089142+09:00"
+ },
+ {
   "slug": "20270101-1152-cc2bb1",
   "title": "生成AIで逆に疲れるとき 確認と手戻りを減らす5手順",
   "status": "awaiting_publish",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-12-03T11:52:31.197599+09:00"
- },
- {
-  "slug": "20261202-1753-35c994",
-  "title": "生成AIで1年の仕事を振り返る 記憶頼みにしない5手順",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-12-02T17:53:09.162187+09:00"
  }
 ]
