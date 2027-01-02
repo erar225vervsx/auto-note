@@ -7364,8 +7364,10 @@
       "20270102-1153-b51c31-ig-6.png",
       "20270102-1153-b51c31-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 96
+    "status": "published",
+    "issue": 96,
+    "url": "https://note.com/ai_kakunin/n/nda433bcbf4a8",
+    "published_at": "2027-01-02T19:25:17.159288+09:00"
   },
   {
     "title": "電話の伝言メモを生成AIで清書する 聞き違いを広げない5手順",
