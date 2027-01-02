@@ -1,5 +1,12 @@
 [
  {
+  "slug": "20270102-1153-b51c31",
+  "title": "生成AIでやさしい日本語に書き換える 意味を落とさない5手順",
+  "status": "awaiting_publish",
+  "format": "free",
+  "created_at": "2027-01-02T11:53:07.714967+09:00"
+ },
+ {
   "slug": "20270101-1752-407413",
   "title": "生成AIの使用記録を残す あとで説明できる5手順",
   "status": "published",
@@ -411,12 +418,5 @@
   "status": "published",
   "format": "free",
   "created_at": "2026-12-03T17:53:21.481664+09:00"
- },
- {
-  "slug": "20261203-1152-5a15e9",
-  "title": "生成AIとの長いやりとりがずれてきたら 引き継ぎ5手順",
-  "status": "published",
-  "format": "free",
-  "created_at": "2026-12-03T11:52:31.197599+09:00"
  }
 ]
