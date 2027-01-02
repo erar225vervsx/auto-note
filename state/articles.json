@@ -7441,7 +7441,9 @@
       "20270102-1757-0ba483-ig-6.png",
       "20270102-1757-0ba483-ig-7.png"
     ],
-    "status": "awaiting_publish",
-    "issue": 97
+    "status": "published",
+    "issue": 97,
+    "url": "https://note.com/ai_kakunin/n/nf31e35281b3a",
+    "published_at": "2027-01-02T19:26:50.824593+09:00"
   }
 ]
